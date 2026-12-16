@@ -7,6 +7,7 @@
 - [Planet Parcel](https://kezualgames.com/planet-parcel/): what the game is, how to play, features and FAQ
 - [Play in the browser](https://kezualgames.com/planet-parcel/play/): the full game, free
 - [Google Play](https://play.google.com/store/apps/details?id=com.kezualgames.planetparcel): the Android app (Android 7.0 or later)
+- [itch.io](https://kezualgames.itch.io/planet-parcel): the browser version on itch.io
 - [Privacy policy](https://kezualgames.com/planet-parcel/privacy/)
 
 Key facts: one-tap controls (tap to launch from planet to planet before your orbit decays; tap again to slingshot). Endless mode plus 200 story levels in 11 worlds. Free, no ads, no in-app purchases, plays offline. In English. Not on iPhone yet. Similar to other one-button timing arcade games.
